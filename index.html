@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Motivation | Elevate Your Day</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@300;500;700&family=Poppins:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-decor">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+    </div>
+
+    <main class="app-container">
+        <header class="header">
+            <h1 class="logo">Daily<span>Motivation</span></h1>
+            <p class="tagline">Start your day with a spark of inspiration.</p>
+        </header>
+
+        <section class="categories">
+            <button class="category-btn active" data-category="all">All</button>
+            <button class="category-btn" data-category="love">Love</button>
+            <button class="category-btn" data-category="friend">Friend</button>
+            <button class="category-btn" data-category="happy">Happy</button>
+            <button class="category-btn" data-category="sad">Sad</button>
+            <button class="category-btn" data-category="sibling">Sibling</button>
+        </section>
+
+        <section id="quote-card" class="quote-card">
+            <div class="quote-content">
+                <i class="quote-icon">"</i>
+                <p id="quote-text" class="quote-text">Click below to find your inspiration for today.</p>
+                <div class="quote-footer">
+                    <span id="quote-author" class="quote-author"></span>
+                </div>
+            </div>
+
+            <div class="card-actions">
+                <button id="new-quote-btn" class="btn primary-btn">
+                    <span>New Inspiration</span>
+                    <div class="btn-shine"></div>
+                </button>
+                <button id="copy-quote-btn" class="btn secondary-btn" title="Copy Quote">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <footer class="app-footer">
+            <p>&copy; 2026 Daily Motivation. Designed with &hearts;</p>
+        </footer>
+    </main>
+
+    <script src="quotes.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
